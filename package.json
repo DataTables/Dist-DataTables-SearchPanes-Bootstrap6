@@ -1,0 +1,60 @@
+{
+    "name": "datatables.net-searchpanes-bs6",
+    "description": "SearchPanes for DataTables with styling for [Bootstrap 6](https://getbootstrap.com/)",
+    "main": "./js/searchPanes.bootstrap6.js",
+    "module": "./js/searchPanes.bootstrap6.mjs",
+    "style": "./css/searchPanes.bootstrap6.css",
+    "types": "./types/searchPanes.bootstrap6.d.ts",
+    "version": "3.0.1",
+    "files": [
+        "js",
+        "css",
+        "types"
+    ],
+    "keywords": [
+        "SearchPanes",
+        "search",
+        "filtering",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table",
+        "filter",
+        "sort"
+    ],
+    "dependencies": {
+        "datatables.net-searchpanes": "3.0.1",
+        "datatables.net-bs6": "^3.1"
+    },
+    "author": {
+        "name": "SpryMedia Ltd",
+        "url": "http://datatables.net"
+    },
+    "homepage": "https://datatables.net",
+    "bugs": "https://datatables.net/forums",
+    "license": "SEE LICENSE IN License.txt",
+    "exports": {
+        ".": {
+            "types": "./types/searchPanes.bootstrap6.d.ts",
+            "style": "./css/searchPanes.bootstrap6.css",
+            "import": "./js/searchPanes.bootstrap6.mjs",
+            "require": "./js/searchPanes.bootstrap6.js",
+            "default": "./js/searchPanes.bootstrap6.mjs"
+        },
+        "./js/*": "./js/*",
+        "./css": {
+            "types": "./types/css.d.ts",
+            "default": "./css/searchPanes.bootstrap6.css"
+        },
+        "./css/*": {
+            "types": "./types/css.d.ts",
+            "default": "./css/*"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true,
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/DataTables/SearchPanes.git"
+    }
+}

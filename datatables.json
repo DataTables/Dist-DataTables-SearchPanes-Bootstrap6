@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/searchPanes.bootstrap6.js",
+        "js/searchPanes.bootstrap6.min.js",
+        "js/searchPanes.bootstrap6.min.mjs",
+        "js/searchPanes.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/searchPanes.bootstrap6.css",
+        "css/searchPanes.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/searchPanes.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/SearchPanes",
+    "last-tag": "3.0.1",
+    "last-sync": "336ef55c050d3d326e5c918db5de0acae5c3100e"
+}

@@ -1,0 +1,32 @@
+{
+    "name": "datatables.net/datatables.net-searchpanes-bs6",
+    "description": "SearchPanes for DataTables with styling for Bootstrap 6",
+    "support": {
+        "forum": "https://datatables.net/forums"
+    },
+    "homepage": "http://www.datatables.net/",
+    "authors": [
+        {
+            "name": "SpryMedia",
+            "homepage": "https://datatables.net"
+        }
+    ],
+    "license": [
+        "proprietary"
+    ],
+    "prefer-stable": true,
+    "minimum-stability": "dev",
+    "keywords": [
+        "SearchPanes",
+        "search",
+        "filtering",
+        "Bootstrap",
+        "Bootstrap 6",
+        "Datatables",
+        "table"
+    ],
+    "require": {
+        "datatables.net/datatables.net-searchpanes": "3.0.1",
+        "datatables.net/datatables.net-bs6": "^3.1"
+    }
+}
