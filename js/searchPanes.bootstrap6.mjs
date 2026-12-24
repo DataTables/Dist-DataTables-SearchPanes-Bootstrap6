@@ -1,8 +1,8 @@
-/*! SearchPanes Bootstrap 5 styling 3.0.1 for DataTables
+/*! SearchPanes Bootstrap 6 styling 3.0.1 for DataTables
  * Copyright (c) SpryMedia Ltd - https://datatables.net/license/plus
  */
 
-import DataTable from 'datatables.net-bs6';
+import DataTable from 'datatables.net-bs';
 import SearchPanes from 'datatables.net-searchpanes';
 
 util.object.assignDeep(DataTable.SearchPane.classes, {
@@ -12,22 +12,23 @@ util.object.assignDeep(DataTable.SearchPane.classes, {
     pane: {
         container: 'table'
     },
-    paneButton: 'btn btn-subtle',
+    paneButton: 'theme-secondary btn-outline',
     pill: 'badge rounded-pill bg-secondary',
     search: 'form-control search',
     table: 'table table-sm table-borderless',
     topRow: 'dtsp-topRow'
 });
 util.object.assignDeep(DataTable.SearchPanes.classes, {
-    clearAll: 'dtsp-clearAll btn btn-subtle',
-    collapseAll: 'dtsp-collapseAll btn btn-subtle',
+    clearAll: 'dtsp-clearAll theme-secondary btn-outline',
+    collapseAll: 'dtsp-collapseAll theme-secondary btn-outline',
+    collapseGroup: 'btn-group',
     container: 'dtsp-searchPanes',
     disabledButton: 'disabled',
     panes: 'dtsp-panes dtsp-panesContainer',
     search: DataTable.SearchPane.classes.search,
-    showAll: 'dtsp-showAll btn btn-subtle',
+    showAll: 'dtsp-showAll theme-secondary btn-outline',
     title: 'dtsp-title',
-    titleRow: 'dtsp-titleRow'
+    titleRow: 'dtsp-titleRow md:d-flex justify-content-between'
 });
 
 

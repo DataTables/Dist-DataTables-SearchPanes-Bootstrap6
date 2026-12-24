@@ -341,25 +341,14 @@ html[data-bs-theme=dark] div.dtsp-topRow div.dtsp-subRow1 div.dtsp-searchCont in
   color: white;
 }
 
-div.dtsp-panesContainer button.btn-subtle {
-  background-color: #f8f9fa;
-  border: 1px solid #ced4da;
-}
-div.dtsp-panesContainer button.btn-subtle.disabled {
-  opacity: 0.5;
-}
-div.dtsp-panesContainer button.btn-subtle:hover {
-  background-color: rgb(203.375, 210.75, 218.125);
-}
-div.dtsp-panesContainer button.dtsp-clearAll,
-div.dtsp-panesContainer button.dtsp-showAll {
-  margin-left: 3px;
-}
 div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow {
   margin: 0.5em 0;
 }
 div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow div.dtsp-subRow2 {
   margin-left: 0.5em;
+}
+div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow div.dtsp-subRow2 div.btn-group button:not(:last-child) {
+  border-right: none;
 }
 div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow button {
   width: 35px;
@@ -392,27 +381,30 @@ div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow.dtsp-bordered:hover 
 div.dtsp-panesContainer div.dtsp-searchPane div.dtsp-topRow.dtsp-bordered:hover input.dtsp-paneInputButton {
   pointer-events: none;
 }
-div.dtsp-panesContainer div.dtsp-searchPane div.dt-container,
-div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper {
-  border: 2px #f0f0f0 solid;
-  border-radius: 4px;
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container {
+  border: var(--bs-border-width) solid var(--bs-secondary-border);
+  border-radius: var(--bs-radius-5);
 }
-div.dtsp-panesContainer div.dtsp-searchPane div.dt-container:hover,
-div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper:hover {
-  border: 2px solid #cfcfcf !important;
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container:hover {
+  border: var(--bs-border-width) solid var(--bs-border-emphasized) !important;
 }
-div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dtsp-nameCont span.badge,
-div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper div.dtsp-nameCont span.badge {
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dt-layout-table {
+  margin-block-start: 0;
+}
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dt-scroll-body {
+  background: var(--bs-table-bg) !important;
+  border-radius: var(--bs-radius-5);
+}
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dtsp-nameCont span.badge {
   min-width: 30px;
   line-height: 1.25em;
   margin-top: 3.5px;
+  color: var(--bs-fg-body) !important;
 }
-div.dtsp-panesContainer div.dtsp-searchPane div.dt-container > div.row.mt-2,
-div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper > div.row.mt-2 {
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container > div.row.mt-2 {
   margin: 0 !important;
 }
-div.dtsp-panesContainer div.dtsp-searchPane div.dt-container > div.row.mt-2 > *,
-div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper > div.row.mt-2 > * {
+div.dtsp-panesContainer div.dtsp-searchPane div.dt-container > div.row.mt-2 > * {
   padding: 0;
 }
 div.dtsp-panesContainer button.disabled {
@@ -434,46 +426,5 @@ html[data-bs-theme=dark] div.dtsp-topRow button.dtsp-countButton span {
 }
 html[data-bs-theme=dark] div.dtsp-topRow input.dtsp-paneInputButton,
 html[data-bs-theme=dark] div.dtsp-topRow button {
-  color: inherit;
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer button.btn-subtle {
-  background-color: rgb(33, 37, 41);
-  border: var(--bs-border-width) solid var(--bs-border-color);
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer button.btn-subtle:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-clearAll,
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-collapseAll,
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-showAll {
-  color: inherit;
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-clearAll:hover,
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-collapseAll:hover,
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-showAll:hover {
-  background-color: rgb(64, 69, 73);
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer button.dtsp-disabledButton {
-  color: rgb(124, 124, 124);
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper {
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container:hover,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper:hover {
-  border: 1px solid rgba(255, 255, 255, 0.3) !important;
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dt-scroll-body,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dataTables_scrollBody,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper div.dt-scroll-body,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper div.dataTables_scrollBody {
-  background: var(--bs-table-bg) !important;
-}
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dt-scroll-body div.dtsp-nameCont span.dtsp-pill,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dt-container div.dataTables_scrollBody div.dtsp-nameCont span.dtsp-pill,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper div.dt-scroll-body div.dtsp-nameCont span.dtsp-pill,
-html[data-bs-theme=dark] div.dtsp-panesContainer div.dtsp-searchPane div.dataTables_wrapper div.dataTables_scrollBody div.dtsp-nameCont span.dtsp-pill {
-  background-color: rgb(33, 37, 41);
   color: inherit;
 }
